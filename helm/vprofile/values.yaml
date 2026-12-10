@@ -1,7 +1,7 @@
 defaultUser: guest
 app:
   image: public.ecr.aws/m6v6h3z9/ecrdemo-profile
-  tag: f92a001
+  tag: 724c9f9
   replicas: 1
   containerPort: 8080
   servicePort: 8080
